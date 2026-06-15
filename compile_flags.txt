@@ -1,0 +1,17 @@
+--target=mips64-elf
+-march=mips3
+-DN64
+-std=gnu17
+-O2
+-ffunction-sections
+-fdata-sections
+-ffast-math
+-g
+-Wall
+-Werror
+-nostdinc
+-I/home/ewerton/libdragon-toolchain/gcc-include/14.2.0/include
+-I/home/ewerton/libdragon-toolchain/mips64-elf-include
+-I/home/ewerton/Projetos/NESGame/libdragon/include
+-I/home/ewerton/Projetos/NESGame/src/include
+-I/home/ewerton/Projetos/NESGame/src
